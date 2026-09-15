@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible ScaleLink problem
+body:
+  - type: input
+    id: device
+    attributes: { label: Scale model, placeholder: "Xiaomi Mi Smart Scale 2 / XMTZC04HM" }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: Phone and Android version }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: Expected behavior }
+  - type: textarea
+    id: actual
+    attributes: { label: Actual behavior }

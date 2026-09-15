@@ -1,0 +1,516 @@
+# =============================================================================
+# ScaleLink - .gitignore
+# AlpWare Studio
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# Gradle
+# -----------------------------------------------------------------------------
+
+.gradle/
+**/.gradle/
+
+build/
+**/build/
+
+!gradle/wrapper/gradle-wrapper.jar
+
+
+# -----------------------------------------------------------------------------
+# Android Studio / IntelliJ IDEA
+# -----------------------------------------------------------------------------
+
+.idea/
+
+*.iml
+*.ipr
+*.iws
+
+out/
+
+.navigation/
+captures/
+
+# Android Studio native build cache
+.externalNativeBuild/
+.cxx/
+
+# IDE-generated workspace/user-specific files
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries/
+.idea/**/shelf/
+.idea/**/contentModel.xml
+
+
+# -----------------------------------------------------------------------------
+# Android local configuration
+# -----------------------------------------------------------------------------
+
+local.properties
+
+# Legacy Android project metadata
+project.properties
+
+
+# -----------------------------------------------------------------------------
+# Android build outputs
+# -----------------------------------------------------------------------------
+
+*.apk
+*.ap_
+*.aab
+*.aar
+*.dex
+
+*.class
+
+bin/
+gen/
+
+lint-results*.html
+lint-results*.xml
+lint-results*.sarif
+
+lint/
+outputs/
+
+mapping.txt
+seeds.txt
+usage.txt
+
+
+# -----------------------------------------------------------------------------
+# R8 / ProGuard generated output
+# -----------------------------------------------------------------------------
+
+**/mapping/
+**/proguard/
+**/retrace/
+
+*.mapping
+
+
+# -----------------------------------------------------------------------------
+# Signing / release credentials
+# -----------------------------------------------------------------------------
+
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+
+keystore.properties
+signing.properties
+release.properties
+credentials.properties
+
+# Local release configuration
+release/
+private/
+secrets/
+
+
+# -----------------------------------------------------------------------------
+# Secrets / environment
+# -----------------------------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+secrets.properties
+
+*.secret
+*.secrets
+
+google-services.local.json
+
+# Never commit local API/service credentials
+credentials.json
+service-account.json
+service-account*.json
+
+
+# -----------------------------------------------------------------------------
+# Kotlin
+# -----------------------------------------------------------------------------
+
+.kotlin/
+
+# Kotlin compiler caches
+**/.kotlin/
+
+# Kotlin/Native output if introduced in the future
+.konan/
+
+
+# -----------------------------------------------------------------------------
+# KSP / KAPT generated files
+# -----------------------------------------------------------------------------
+
+**/ksp/
+**/kapt/
+**/kaptKotlin/
+
+
+# -----------------------------------------------------------------------------
+# Compose
+# -----------------------------------------------------------------------------
+
+# Compose compiler reports / metrics when generated locally
+compose_metrics/
+compose_reports/
+
+**/compose_metrics/
+**/compose_reports/
+
+
+# -----------------------------------------------------------------------------
+# Room
+# -----------------------------------------------------------------------------
+
+# Keep Room schema files only if explicitly version-controlled.
+#
+# If schemas are configured under:
+# app/schemas/
+#
+# DO NOT ignore that directory.
+#
+# Generated temporary Room files:
+**/roomSchemas/
+
+
+# -----------------------------------------------------------------------------
+# Test outputs
+# -----------------------------------------------------------------------------
+
+test-results/
+**/test-results/
+
+reports/
+**/reports/
+
+coverage/
+**/coverage/
+
+*.exec
+*.ec
+*.coverage
+
+jacoco/
+
+
+# -----------------------------------------------------------------------------
+# Benchmark / Baseline Profile outputs
+# -----------------------------------------------------------------------------
+
+benchmarkData/
+baselineProfiles/generated/
+
+**/benchmarkData/
+
+# Do not ignore checked-in baseline profile source files such as:
+# src/main/baseline-prof.txt
+
+
+# -----------------------------------------------------------------------------
+# Android device / emulator artifacts
+# -----------------------------------------------------------------------------
+
+*.hprof
+
+screenshots/
+screenrecordings/
+
+device-explorer/
+
+
+# -----------------------------------------------------------------------------
+# Logs
+# -----------------------------------------------------------------------------
+
+*.log
+logs/
+
+hs_err_pid*
+replay_pid*
+
+
+# -----------------------------------------------------------------------------
+# Temporary files
+# -----------------------------------------------------------------------------
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+*.rej
+
+*~
+~*
+
+.cache/
+tmp/
+temp/
+
+
+# -----------------------------------------------------------------------------
+# macOS
+# -----------------------------------------------------------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+Icon?
+
+._*
+
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+
+# -----------------------------------------------------------------------------
+# Windows
+# -----------------------------------------------------------------------------
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+Desktop.ini
+$RECYCLE.BIN/
+
+*.stackdump
+
+[Dd]esktop.ini
+
+
+# -----------------------------------------------------------------------------
+# Linux
+# -----------------------------------------------------------------------------
+
+*~
+.directory
+
+.Trash-*
+.nfs*
+
+
+# -----------------------------------------------------------------------------
+# VS Code / other editors
+# -----------------------------------------------------------------------------
+
+.vscode/
+
+.history/
+
+*.code-workspace
+
+
+# -----------------------------------------------------------------------------
+# Firebase / Google tooling
+# -----------------------------------------------------------------------------
+
+.firebase/
+
+firebase-debug.log
+firebase-debug.*.log
+
+# ScaleLink currently does not require Firebase.
+# If Google services are introduced later, review whether google-services.json
+# is intended to be public before committing it.
+
+
+# -----------------------------------------------------------------------------
+# Fastlane
+# -----------------------------------------------------------------------------
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+fastlane/readme.md
+
+
+# -----------------------------------------------------------------------------
+# GitHub / CI local artifacts
+# -----------------------------------------------------------------------------
+
+artifacts/
+
+ci-output/
+
+github-actions-local/
+
+
+# -----------------------------------------------------------------------------
+# Distribution packages
+# -----------------------------------------------------------------------------
+
+dist/
+distribution/
+
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# If release archives are intentionally tracked, remove the relevant rule above.
+
+
+# -----------------------------------------------------------------------------
+# Dependency / tooling caches
+# -----------------------------------------------------------------------------
+
+node_modules/
+
+.gradle-cache/
+
+.m2/
+
+.maven/
+
+
+# -----------------------------------------------------------------------------
+# Android SDK / NDK local files
+# -----------------------------------------------------------------------------
+
+android-sdk/
+sdk/
+
+ndk/
+
+.ndk/
+
+
+# -----------------------------------------------------------------------------
+# Local databases
+# -----------------------------------------------------------------------------
+
+*.db
+*.db-shm
+*.db-wal
+
+*.sqlite
+*.sqlite3
+
+
+# -----------------------------------------------------------------------------
+# Local preferences / development data
+# -----------------------------------------------------------------------------
+
+*.prefs
+*.preferences
+
+local-data/
+dev-data/
+sample-data-private/
+
+
+# -----------------------------------------------------------------------------
+# BLE / device debugging
+# -----------------------------------------------------------------------------
+
+bluetooth-logs/
+ble-logs/
+gatt-dumps/
+
+*.pcap
+*.pcapng
+
+# Avoid committing real device identifiers or raw diagnostic captures.
+device-dumps/
+
+
+# -----------------------------------------------------------------------------
+# Health / personal test data
+# -----------------------------------------------------------------------------
+
+health-data/
+health-connect-export/
+test-measurements-private/
+
+# Never commit real user health exports or measurements.
+
+
+# -----------------------------------------------------------------------------
+# Generated documentation
+# -----------------------------------------------------------------------------
+
+docs/generated/
+
+site/
+
+.dokka/
+**/dokka/
+
+
+# -----------------------------------------------------------------------------
+# Misc IDE/tooling
+# -----------------------------------------------------------------------------
+
+.factorypath
+.classpath
+.project
+.settings/
+
+.metadata/
+
+nbproject/private/
+
+
+# -----------------------------------------------------------------------------
+# Keep important repository files
+# -----------------------------------------------------------------------------
+
+!.gitignore
+!README.md
+!LICENSE
+!NOTICE
+!SECURITY.md
+!CONTRIBUTING.md
+!CODE_OF_CONDUCT.md
+!CHANGELOG.md
+!PRIVACY.md
+!THIRD_PARTY_NOTICES.md
+
+
+# -----------------------------------------------------------------------------
+# Gradle Wrapper
+# -----------------------------------------------------------------------------
+
+!gradle/
+!gradle/wrapper/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+!gradlew
+!gradlew.bat
+
+
+# =============================================================================
+# End of ScaleLink .gitignore
+# =============================================================================

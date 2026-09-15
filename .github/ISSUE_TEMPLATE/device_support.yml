@@ -1,0 +1,17 @@
+name: New scale support
+description: Propose or contribute support for another Bluetooth scale
+body:
+  - type: input
+    id: manufacturer
+    attributes: { label: Manufacturer }
+    validations: { required: true }
+  - type: input
+    id: model
+    attributes: { label: Exact model }
+    validations: { required: true }
+  - type: textarea
+    id: data
+    attributes: { label: Data the scale reports }
+  - type: textarea
+    id: protocol
+    attributes: { label: Known BLE protocol details or references }
