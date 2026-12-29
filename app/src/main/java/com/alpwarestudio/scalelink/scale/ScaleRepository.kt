@@ -94,8 +94,10 @@ class ScaleRepository(
 
     suspend fun measureAutomatically(address: String) {
         val current = settings.settings.first()
-        if (!current.automaticSync || !address.equals(current.savedScaleAddress, true)) return
-        val identity = savedIdentity(address, current.savedScaleName ?: "MI SCALE2")
+        val savedAddress = current.savedScaleAddress ?: return
+        if (!current.automaticSync || !address.equals(savedAddress, ignoreCase = true)) return
+        // MacAddress.toString() is lowercase, but getRemoteDevice() only accepts uppercase.
+        val identity = savedIdentity(savedAddress, current.savedScaleName ?: "MI SCALE2")
         try {
             measureOnce(identity)
         } catch (error: Exception) {
