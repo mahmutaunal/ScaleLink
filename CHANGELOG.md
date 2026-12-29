@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-12-29
+
+- Fixed automatic sync failing on Android 13 and later with "is not a valid Bluetooth address" (#1)
+
 ## 1.0.0 - 2026-09-12
 
 - Initial open-source release by AlpWare Studio
